@@ -321,17 +321,17 @@ Codex CLI 目前没有额外的 skill 系统。通过 MCP 接入了 AIVault。
 
 ## 五、共享矩阵速查
 
-| 工具 | OpenClaw | Claude Code | Codex | 共享方式 |
-|------|----------|-------------|-------|---------|
-| AIVault MCP | ✅ | ✅ | ✅ | MCP stdio |
-| tvremix MCP | ✅ | ❌ | ❌ | 仅 OpenClaw |
-| OpenClaw Skills (53) | ✅ | ❌ | ❌ | OpenClaw 独有 |
-| 用户级 Skills (4) | ✅ | ❌ | ❌ | OpenClaw 独有 |
-| Superpowers | ❌ | ✅ | ❌ | CC 独有 |
-| Karpathy | ❌ | ✅ | ❌ | CC 独有 |
-| Codex Plugin | ❌ | ✅ | ✅ | CC↔Codex |
-| gh CLI | ✅ | ✅ | ✅ | 系统级 |
-| Ollama | ✅ | ✅ | ✅ | 系统级 |
+| 工具                   | OpenClaw | Claude Code | Codex | 共享方式        |
+| -------------------- | -------- | ----------- | ----- | ----------- |
+| AIVault MCP          | ✅        | ✅           | ✅     | MCP stdio   |
+| tvremix MCP          | ✅        | ❌           | ❌     | 仅 OpenClaw  |
+| OpenClaw Skills (53) | ✅        | ❌           | ❌     | OpenClaw 独有 |
+| 用户级 Skills (4)       | ✅        | ❌           | ❌     | OpenClaw 独有 |
+| Superpowers          | ❌        | ✅           | ❌     | CC 独有       |
+| Karpathy             | ❌        | ✅           | ❌     | CC 独有       |
+| Codex Plugin         | ❌        | ✅           | ✅     | CC↔Codex    |
+| gh CLI               | ✅        | ✅           | ✅     | 系统级         |
+| Ollama               | ✅        | ✅           | ✅     | 系统级         |
 
 ---
 
