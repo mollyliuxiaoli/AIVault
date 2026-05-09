@@ -1,0 +1,16 @@
+# Obsidian
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/plugins/
+.obsidian/themes/
+.trash/
+
+# OS
+.DS_Store
+*.swp
+*~
+
+# Embeddings / index cache (can be rebuilt)
+*.index
+*.bin
+chroma_db/
