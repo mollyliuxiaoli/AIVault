@@ -50,12 +50,12 @@ confidence: high
 
 ### 自定义 Skills
 
-| Skill | 所属 Agent | 用途 |
-|-------|-----------|------|
-| **follow-builders** | 全局 (~/.openclaw/skills/) | AI builders 动态 |
-| **xiaohongshu-skills** | 全局 (~/.openclaw/skills/) | 小红书笔记 |
-| **tikhub-api-skill** | main + douyin-content-bot | 社交媒体 API |
-| **douyin-search** | douyin-content-bot | 抖音搜索 |
+| Skill                  | 所属 Agent                  | 用途             |
+| ---------------------- | ------------------------- | -------------- |
+| **follow-builders**    | 全局 (~/.openclaw/skills/)  | AI builders 动态 |
+| **xiaohongshu-skills** | 全局 (~/.openclaw/skills/)  | 小红书笔记          |
+| **tikhub-api-skill**   | main + douyin-content-bot | 社交媒体 API       |
+| **douyin-search**      | douyin-content-bot        | 抖音搜索           |
 
 ### 系统内置（未激活 / 按需加载）
 
