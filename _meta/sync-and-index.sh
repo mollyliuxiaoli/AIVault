@@ -10,8 +10,12 @@ PYTHON="/Library/Frameworks/Python.framework/Versions/3.14/bin/python3"
 echo "=== $(date '+%Y-%m-%d %H:%M') AIVault Sync ==="
 
 # Step 1: Sync OpenClaw memories to AIVault
-echo "--- Syncing memories ---"
+echo "--- Syncing OpenClaw memories ---"
 $PYTHON "$VAULT/_meta/sync-to-aivault.py"
+
+# Step 1b: Sync Hermes ↔ AIVault
+echo "--- Syncing Hermes ↔ AIVault ---"
+$PYTHON "$VAULT/_meta/hermes-aivault-sync.py"
 
 # Step 2: Re-index
 echo "--- Re-indexing ---"
