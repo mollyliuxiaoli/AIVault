@@ -27,26 +27,26 @@ confidence: high
 
 ### 系统内置（激活状态）
 
-| Skill | 用途 | 可用指令 |
-|-------|------|---------|
-| **acp-router** | 路由 ACP harness 请求（Claude Code/Codex 等） | 自动触发 |
-| **feishu-doc** | 飞书文档读写 | `feishu_doc` tool |
-| **feishu-drive** | 飞书云盘文件管理 | `feishu_drive` tool |
-| **feishu-perm** | 飞书权限管理 | `feishu_perm` tool |
-| **feishu-wiki** | 飞书知识库导航 | `feishu_wiki` tool |
-| **coding-agent** | 委派编码任务给 Codex/Claude Code/Pi | 后台 spawn |
-| **gh-issues** | GitHub Issues 自动处理+PR | `/gh-issues` |
-| **github** | GitHub 操作（issues, PR, CI） | `gh` CLI |
-| **healthcheck** | 主机安全审计+加固 | `/healthcheck` |
-| **mcporter** | MCP 服务器管理/调用 | `/mcporter` |
-| **nano-pdf** | 自然语言编辑 PDF | `nano-pdf` CLI |
-| **node-connect** | 设备连接诊断 | 自动触发 |
-| **skill-creator** | 创建/改进 AgentSkills | 自动触发 |
-| **video-frames** | 视频帧/片段提取（ffmpeg） | `ffmpeg` |
-| **weather** | 天气查询（wttr.in / Open-Meteo） | 自动触发 |
-| **follow-builders** | AI 行业动态摘要 | `/ai` |
-| **xhs-note-creator** | 小红书笔记创作+发布 | 自动触发 |
-| **tikhub-api-helper** | 社交媒体数据查询（抖音/小红书/YouTube等） | 自动触发 |
+| Skill                 | 用途                                     | 可用指令                |
+| --------------------- | -------------------------------------- | ------------------- |
+| **acp-router**        | 路由 ACP harness 请求（Claude Code/Codex 等） | 自动触发                |
+| **feishu-doc**        | 飞书文档读写                                 | `feishu_doc` tool   |
+| **feishu-drive**      | 飞书云盘文件管理                               | `feishu_drive` tool |
+| **feishu-perm**       | 飞书权限管理                                 | `feishu_perm` tool  |
+| **feishu-wiki**       | 飞书知识库导航                                | `feishu_wiki` tool  |
+| **coding-agent**      | 委派编码任务给 Codex/Claude Code/Pi           | 后台 spawn            |
+| **gh-issues**         | GitHub Issues 自动处理+PR                  | `/gh-issues`        |
+| **github**            | GitHub 操作（issues, PR, CI）              | `gh` CLI            |
+| **healthcheck**       | 主机安全审计+加固                              | `/healthcheck`      |
+| **mcporter**          | MCP 服务器管理/调用                           | `/mcporter`         |
+| **nano-pdf**          | 自然语言编辑 PDF                             | `nano-pdf` CLI      |
+| **node-connect**      | 设备连接诊断                                 | 自动触发                |
+| **skill-creator**     | 创建/改进 AgentSkills                      | 自动触发                |
+| **video-frames**      | 视频帧/片段提取（ffmpeg）                       | `ffmpeg`            |
+| **weather**           | 天气查询（wttr.in / Open-Meteo）             | 自动触发                |
+| **follow-builders**   | AI 行业动态摘要                              | `/ai`               |
+| **xhs-note-creator**  | 小红书笔记创作+发布                             | 自动触发                |
+| **tikhub-api-helper** | 社交媒体数据查询（抖音/小红书/YouTube等）              | 自动触发                |
 
 ### 自定义 Skills
 
