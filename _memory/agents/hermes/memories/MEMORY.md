@@ -1,0 +1,11 @@
+User's Hermes has AIVault at /Users/molly/Documents/AIVault. File-system sync exposes AIVault data under ~/.hermes/memories/aivault-compiled and ~/.hermes/memories/aivault-knowledge, and Hermes' own AIVault memory directory is /Users/molly/Documents/AIVault/_memory/agents/hermes. The aivault MCP server is configured/enabled but currently `hermes mcp test aivault` fails with `StdioServerParameters` undefined.
+§
+User's macOS environment has lark-cli installed at /usr/local/bin/lark-cli for Feishu/Lark APIs. `lark-cli docs +fetch --doc <feishu wiki/doc URL>` successfully read the user's Feishu wiki link on 2026-05-10, even though `lark-cli doctor` reported the local token expired; retry docs +fetch before asking for re-login.
+§
+User is interested in a fallback private VPN/proxy setup: sing-box on Ubuntu/Debian VPS with VLESS + Reality + Vision inbound on port 443, optional upstream authenticated residential SOCKS5 outbound as the only exit, DNS via sing-box DoH detoured through proxy-out to prevent leaks, and client VLESS URI for Shadowrocket/Surge/sing-box. User may ask to deploy this if their current VPN fails.
+§
+User's default Hermes gateway intentionally has the Weixin/WeChat platform disabled by commenting all WEIXIN_* entries in /Users/molly/.hermes/.env; Feishu remains enabled. Backup of the pre-disable env was saved at /Users/molly/.hermes/.env.bak-20260511-130642-disable-weixin.
+§
+OpenClaw gateway watchdog cron job `2126decd35a5` should run silently: no proactive Feishu messages; it monitors/restarts in the background and stores status/history in `~/.hermes/state/openclaw_watchdog.json` for on-demand inspection.
+§
+User's local 影刀/Shadowbot app projects are under /Users/molly/Library/Application Support/Shadowbot/users/<user_id>/apps/<uuid>/xbot_robot; “五个数字人” project is at /Users/molly/Library/Application Support/Shadowbot/users/728875200590651394/apps/8c94a0be-9a5d-4e0a-bc94-0da63764ea20/xbot_robot. Hermes/OpenClaw bundle is /Users/molly/Desktop/Hermes/yingdao-five-digital-humans-workflow with image assets complete 92/92; coordinate/intelligent execution report: 智能执行改造与坐标校准方案.md.
