@@ -29,3 +29,47 @@ STDERR: sqlite3.OperationalError: database is locked
 Indexed chunks: 115, Files: 45
 
 --- Git commit & push ---
+[main 99dbed9] auto: sync + reindex 2026-05-17 15:55
+ 26 files changed, 2099 insertions(+), 334 deletions(-)
+ create mode 100644 _knowledge/yingdao-five-digital-humans-workflow.md
+ create mode 100644 _memory/agents/hermes/memories/MEMORY.md
+ create mode 100644 _memory/agents/hermes/memories/aivault-compiled/compile-task-2026-05-09.md
+ create mode 100644 _memory/agents/hermes/memories/aivault-guide.md
+ create mode 100644 _memory/agents/hermes/memories/aivault-knowledge/skills-analysis.md
+ create mode 100644 _memory/agents/hermes/memories/aivault-knowledge/skills-reference.md
+ create mode 100644 _memory/agents/hermes/memories/aivault-knowledge/tools-inventory.md
+ create mode 100644 _memory/agents/hermes/memories/aivault-knowledge/yingdao-five-digital-humans-workflow.md
+ create mode 100644 _memory/agents/openclaw-advisor/2026-05-15.md
+ create mode 100644 _memory/agents/openclaw-be-rich/2026-05-11.md
+ create mode 100644 _memory/agents/openclaw-be-rich/2026-05-12.md
+ create mode 100644 _memory/agents/openclaw-be-rich/2026-05-13.md
+ create mode 100644 _memory/agents/openclaw-be-rich/2026-05-14.md
+ create mode 100644 _memory/agents/openclaw-be-rich/2026-05-15.md
+ create mode 100644 _memory/agents/openclaw-douyin/2026-05-10.md
+ create mode 100644 _memory/agents/openclaw-douyin/2026-05-11.md
+ create mode 100644 _memory/agents/openclaw-douyin/2026-05-12.md
+ create mode 100644 _memory/agents/openclaw-douyin/2026-05-14.md
+ create mode 100644 _memory/agents/openclaw-douyin/2026-05-15.md
+ create mode 100644 _memory/agents/openclaw-douyin/2026-05-17.md
+ create mode 100644 _meta/sync.log
+To github.com:mollyliuxiaoli/AIVault.git
+   881c495..99dbed9  main -> main
+=== Done ===
+=== 2026-05-17 16:00 AIVault Sync ===
+--- Syncing OpenClaw memories ---
+All up to date, nothing to sync
+--- Syncing Hermes ↔ AIVault ---
+All in sync
+--- Re-indexing ---
+Indexing 79 files...
+
+STDERR: Traceback (most recent call last):
+STDERR:   File "/Users/molly/Documents/AIVault/_meta/indexer.py", line 84, in <module>
+STDERR:     n = index_file(conn, vault, f)
+STDERR:   File "/Users/molly/Documents/AIVault/_meta/indexer.py", line 55, in index_file
+STDERR:     conn.execute("DELETE FROM chunks WHERE file_path=?", (rel,))
+STDERR:     ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+STDERR: sqlite3.OperationalError: database is locked
+Indexed chunks: 118, Files: 46
+
+--- Git commit & push ---
