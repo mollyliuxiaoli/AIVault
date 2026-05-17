@@ -400,3 +400,52 @@ STDERR: sqlite3.OperationalError: database is locked
 Indexed chunks: 181, Files: 73
 
 --- Git commit & push ---
+[main f2b2ef7] auto: sync + reindex 2026-05-17 17:10
+ 2 files changed, 53 insertions(+)
+To github.com:mollyliuxiaoli/AIVault.git
+   e890a5b..f2b2ef7  main -> main
+=== Done ===
+=== 2026-05-17 17:15 AIVault Sync ===
+--- Syncing OpenClaw memories ---
+All up to date, nothing to sync
+--- Syncing Hermes ↔ AIVault ---
+All in sync
+--- Re-indexing ---
+Traceback (most recent call last):
+  File "/Users/molly/Documents/AIVault/_meta/reindex.py", line 11, in <module>
+    result = subprocess.run(
+        [PYTHON, INDEXER, "index"],
+        capture_output=True, text=True, timeout=600
+    )
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/subprocess.py", line 556, in run
+    stdout, stderr = process.communicate(input, timeout=timeout)
+                     ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/subprocess.py", line 1220, in communicate
+    stdout, stderr = self._communicate(input, endtime, timeout)
+                     ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/subprocess.py", line 2127, in _communicate
+    self._check_timeout(endtime, orig_timeout, stdout, stderr)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/subprocess.py", line 1267, in _check_timeout
+    raise TimeoutExpired(
+    ...<2 lines>...
+            stderr=b''.join(stderr_seq) if stderr_seq else None)
+subprocess.TimeoutExpired: Command '['/Library/Frameworks/Python.framework/Versions/3.14/bin/python3', '/Users/molly/Documents/AIVault/_meta/indexer.py', 'index']' timed out after 600 seconds
+=== 2026-05-17 17:20 AIVault Sync ===
+--- Syncing OpenClaw memories ---
+All up to date, nothing to sync
+--- Syncing Hermes ↔ AIVault ---
+All in sync
+--- Re-indexing ---
+Indexing 79 files...
+
+STDERR: Traceback (most recent call last):
+STDERR:   File "/Users/molly/Documents/AIVault/_meta/indexer.py", line 84, in <module>
+STDERR:     n = index_file(conn, vault, f)
+STDERR:   File "/Users/molly/Documents/AIVault/_meta/indexer.py", line 55, in index_file
+STDERR:     conn.execute("DELETE FROM chunks WHERE file_path=?", (rel,))
+STDERR:     ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+STDERR: sqlite3.OperationalError: database is locked
+Indexed chunks: 181, Files: 73
+
+--- Git commit & push ---
