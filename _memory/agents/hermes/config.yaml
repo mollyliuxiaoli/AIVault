@@ -338,6 +338,8 @@ approvals:
   mcp_reload_confirm: true
 command_allowlist:
 - delete in root path
+- script execution via -e/-c flag
+- shell command via -c/-lc flag
 - hermes update (restarts gateway, kills running agents)
 quick_commands: {}
 hooks: {}
