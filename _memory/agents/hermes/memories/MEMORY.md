@@ -8,4 +8,4 @@ User's default Hermes gateway intentionally has the Weixin/WeChat platform disab
 §
 OpenClaw gateway watchdog cron job `2126decd35a5` should run silently: no proactive Feishu messages; it monitors/restarts in the background and stores status/history in `~/.hermes/state/openclaw_watchdog.json` for on-demand inspection.
 §
-影刀“五个数字人”: uuid/path .../8c94a0be.../xbot_robot; flows main/process2=1234, process1 empty; Feishu cli_a65b318abafe100d/AARisYCeOhUX8ct1M8mcXD88nbg sheet文案库; bundle ~/Desktop/Hermes/yingdao-five-digital-humans-workflow 92 imgs, encrypted flows. 2026-05-18 子流程2 coords local OK; failures: 图像38=数字人, 图像17=变速 block767 Code107. Runs: keep 剪映 frontmost, screencapture/logs only, no draft delete w/o approval.
+影刀“五个数字人”: uuid/path .../8c94a0be.../xbot_robot; flows main/process2=1234, process1 empty; Feishu cli_a65b318abafe100d/AARisYCeOhUX8ct1M8mcXD88nbg sheet文案库; bundle ~/Desktop/Hermes/yingdao-five-digital-humans-workflow 92 imgs, encrypted flows. 2026-05-18 子流程2 coords local OK; failures: 图像38=数字人 blocks719/1129 Code107, 图像17=变速 block767 Code107. Runs: keep 剪映 frontmost, screencapture/logs only, no draft delete w/o approval.
