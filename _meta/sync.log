@@ -12135,3 +12135,32 @@ Done: 0 indexed, 83 unchanged, 0 empty/error
 Indexed chunks: 201, Files: 83
 
 --- Git commit & push ---
+[main 11120a1] auto: sync + reindex 2026-05-19 21:40
+ 1 file changed, 18 insertions(+)
+To github.com:mollyliuxiaoli/AIVault.git
+   c8cd096..11120a1  main -> main
+=== Done ===
+=== 2026-05-19 21:45 AIVault Sync ===
+--- Syncing OpenClaw memories ---
+Synced 1 files: main(1)
+--- Syncing Hermes ↔ AIVault ---
+All in sync
+--- Re-indexing ---
+=== 2026-05-19 21:50 AIVault Sync ===
+--- Syncing OpenClaw memories ---
+All up to date, nothing to sync
+--- Syncing Hermes ↔ AIVault ---
+All in sync
+--- Re-indexing ---
+Indexing 83 files...
+
+STDERR: Traceback (most recent call last):
+STDERR:   File "/Users/molly/Documents/AIVault/_meta/indexer.py", line 84, in <module>
+STDERR:     n = index_file(conn, vault, f)
+STDERR:   File "/Users/molly/Documents/AIVault/_meta/indexer.py", line 55, in index_file
+STDERR:     conn.execute("DELETE FROM chunks WHERE file_path=?", (rel,))
+STDERR:     ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+STDERR: sqlite3.OperationalError: database is locked
+Indexed chunks: 201, Files: 83
+
+--- Git commit & push ---
