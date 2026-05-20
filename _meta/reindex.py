@@ -5,7 +5,7 @@ reindex.py — 增量更新 AIVault 语义索引
 """
 import subprocess, sys, os
 
-INDEXER = "/Users/molly/Documents/AIVault/_meta/indexer.py"
+INDEXER = os.path.expanduser("~/Documents/AIVault/_meta/indexer.py")
 PYTHON = sys.executable
 
 result = subprocess.run(

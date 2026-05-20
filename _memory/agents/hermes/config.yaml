@@ -1,8 +1,14 @@
 model:
-  base_url: ''
-  default: gpt-5.5
-  provider: openai-codex
-providers: {}
+  default: glm-5.1
+  provider: glm-atest-copy
+providers:
+  openai-codex:
+    request_timeout_seconds: 600
+    stale_timeout_seconds: 900
+    models:
+      gpt-5.5:
+        timeout_seconds: 600
+        stale_timeout_seconds: 900
 fallback_providers: []
 credential_pool_strategies: {}
 toolsets:
@@ -19,7 +25,7 @@ agent:
   gateway_auto_continue_freshness: 3600
   image_input_mode: auto
   disabled_toolsets: []
-  reasoning_effort: xhigh
+  reasoning_effort: high
 terminal:
   backend: local
   modal_mode: auto
@@ -95,6 +101,7 @@ prompt_caching:
 openrouter:
   response_cache: true
   response_cache_ttl: 300
+  min_coding_score: 0.65
 bedrock:
   region: ''
   discovery:
@@ -215,7 +222,7 @@ display:
 dashboard:
   theme: default
 privacy:
-  redact_pii: false
+  redact_pii: true
 tts:
   provider: edge
   edge:
@@ -336,12 +343,13 @@ approvals:
   timeout: 60
   cron_mode: deny
   mcp_reload_confirm: true
+  destructive_slash_confirm: true
 command_allowlist:
-- hermes update (restarts gateway, kills running agents)
-- shell command via -c/-lc flag
-- delete in root path
-- script execution via -e/-c flag
 - script execution via heredoc
+- recursive delete
+- git reset --hard (destroys uncommitted changes)
+- script execution via -e/-c flag
+- delete in root path
 quick_commands: {}
 hooks: {}
 hooks_auto_accept: false
@@ -389,12 +397,24 @@ updates:
   pre_update_backup: false
   backup_keep: 5
 _config_version: 23
-mcp_servers:
-  aivault:
-    args:
-    - /Users/molly/Documents/AIVault/_meta/mcp_server.py
-    command: /Library/Frameworks/Python.framework/Versions/3.14/bin/python3
-    enabled: true
+custom_providers:
+- name: glm-atest
+  base_url: https://open.bigmodel.cn/api/anthropic
+  api_key: 0ade9a4a61f0475b8de463eef75ea190.nXxoCPs2TyrXm6kQ
+  api_mode: anthropic_messages
+  models:
+    glm-5:
+      name: GLM-5
+  model: glm-5
+- name: glm-atest-copy
+  base_url: https://open.bigmodel.cn/api/anthropic
+  api_key: 0ade9a4a61f0475b8de463eef75ea190.nXxoCPs2TyrXm6kQ
+  api_mode: anthropic_messages
+  models:
+    glm-5.1:
+      name: GLM-5.1
+  model: glm-5.1
+mcp_servers: {}
 
 # ── Fallback Model ────────────────────────────────────────────────────
 # Automatic provider failover when primary is unavailable.
