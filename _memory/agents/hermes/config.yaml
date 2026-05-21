@@ -1,7 +1,7 @@
 model:
-  base_url: https://openrouter.ai/api/v1
+  base_url: https://chatgpt.com/backend-api/codex
   default: gpt-5.5
-  provider: auto
+  provider: openai-codex
 providers: {}
 fallback_providers: []
 credential_pool_strategies: {}
