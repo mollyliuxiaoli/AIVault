@@ -17,6 +17,10 @@ $PYTHON "$VAULT/_meta/sync-to-aivault.py"
 echo "--- Syncing Hermes ↔ AIVault ---"
 $PYTHON "$VAULT/_meta/hermes-aivault-sync.py"
 
+# Step 1c: Sync Codex sessions to AIVault
+echo "--- Syncing Codex sessions ---"
+$PYTHON "$VAULT/_meta/codex-to-aivault.py"
+
 # Step 2: Re-index
 echo "--- Re-indexing ---"
 $PYTHON "$VAULT/_meta/reindex.py"
