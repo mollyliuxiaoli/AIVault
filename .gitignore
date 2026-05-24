@@ -14,3 +14,9 @@
 *.index
 *.bin
 chroma_db/
+
+# Local sync runtime artifacts
+_meta/sync.log
+_meta/*.lock
+_meta/*.lockdir/
+_meta/sync-and-index.sh.bak-*
