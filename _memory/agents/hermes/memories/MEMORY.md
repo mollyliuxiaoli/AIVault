@@ -1,4 +1,4 @@
-Mac "molly的工作MacBook Pro" uses local proxy at 127.0.0.1:6478. Hermes venv moved from Desktop/Hermes to Documents/Hermes (python3.11, certifi OK at new path).
+Mac "molly的工作MacBook Pro" uses local proxy at 127.0.0.1:7897 (verge-mihomo).
 §
 WeChat active app is /Applications/WeChat2.app (v4.1.7). wechat-cli installed via pip editable from /tmp/wechat-cli source. Init completed but message_0/1/2.db keys missing (18/21 keys extracted). Needs re-run of `sudo wechat-cli init` to get all keys.
 §
