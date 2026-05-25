@@ -1,18 +1,11 @@
 #!/bin/bash
 # sync-and-index.sh — 同步 + 索引 + Git 提交
-# 由 cron 定时调用
+# 由 OpenClaw cron 每小时调用
 
 set -e
 
 VAULT="$HOME/Documents/AIVault"
 PYTHON="/Library/Frameworks/Python.framework/Versions/3.14/bin/python3"
-LOCK_DIR="$VAULT/_meta/sync-and-index.lockdir"
-
-if ! mkdir "$LOCK_DIR" 2>/dev/null; then
-    echo "=== $(date '+%Y-%m-%d %H:%M') AIVault Sync skipped: previous run still active ==="
-    exit 0
-fi
-trap 'rmdir "$LOCK_DIR"' EXIT
 
 echo "=== $(date '+%Y-%m-%d %H:%M') AIVault Sync ==="
 
@@ -39,8 +32,8 @@ git add -A
 if git diff --cached --quiet; then
     echo "No changes to commit"
 else
-    nice -n 15 git commit -m "auto: sync + reindex $(date '+%Y-%m-%d %H:%M')"
-    nice -n 15 git push 2>&1 || echo "Push failed (will retry next cycle)"
+    git commit -m "auto: sync + reindex $(date '+%Y-%m-%d %H:%M')"
+    git push 2>&1 || echo "Push failed (will retry next cycle)"
 fi
 
 echo "=== Done ==="
