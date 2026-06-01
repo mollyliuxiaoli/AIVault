@@ -115,73 +115,73 @@ bedrock:
     trace: disabled
 auxiliary:
   vision:
-    provider: auto
-    model: ''
+    provider: glm-openai
+    model: glm-4-flash
     base_url: ''
     api_key: ''
     timeout: 120
     extra_body: {}
     download_timeout: 30
   web_extract:
-    provider: auto
-    model: ''
+    provider: glm-openai
+    model: glm-4-flash
     base_url: ''
     api_key: ''
     timeout: 360
     extra_body: {}
   compression:
-    provider: auto
-    model: ''
+    provider: glm-openai
+    model: glm-4-flash
     base_url: ''
     api_key: ''
     timeout: 120
     extra_body: {}
   session_search:
-    provider: auto
-    model: ''
+    provider: glm-openai
+    model: glm-4-flash
     base_url: ''
     api_key: ''
     timeout: 30
     extra_body: {}
     max_concurrency: 3
   skills_hub:
-    provider: auto
-    model: ''
+    provider: glm-openai
+    model: glm-4-flash
     base_url: ''
     api_key: ''
     timeout: 30
     extra_body: {}
   approval:
-    provider: auto
-    model: ''
+    provider: glm-openai
+    model: glm-4-flash
     base_url: ''
     api_key: ''
     timeout: 30
     extra_body: {}
   mcp:
-    provider: auto
-    model: ''
+    provider: glm-openai
+    model: glm-4-flash
     base_url: ''
     api_key: ''
     timeout: 30
     extra_body: {}
   title_generation:
-    provider: auto
-    model: ''
+    provider: glm-openai
+    model: glm-4-flash
     base_url: ''
     api_key: ''
     timeout: 30
     extra_body: {}
   triage_specifier:
-    provider: auto
-    model: ''
+    provider: glm-openai
+    model: glm-4-flash
     base_url: ''
     api_key: ''
     timeout: 120
     extra_body: {}
   curator:
-    provider: auto
-    model: ''
+    provider: glm-openai
+    model: glm-4-flash
     base_url: ''
     api_key: ''
     timeout: 600
@@ -346,10 +346,11 @@ approvals:
   destructive_slash_confirm: true
 command_allowlist:
 - script execution via heredoc
-- recursive delete
-- git reset --hard (destroys uncommitted changes)
-- script execution via -e/-c flag
 - delete in root path
+- recursive delete
+- script execution via -e/-c flag
+- git reset --hard (destroys uncommitted changes)
+- stop/restart hermes gateway (kills running agents)
 quick_commands: {}
 hooks: {}
 hooks_auto_accept: false
@@ -414,6 +415,14 @@ custom_providers:
     glm-5.1:
       name: GLM-5.1
   model: glm-5.1
+- name: glm-openai
+  base_url: https://open.bigmodel.cn/api/paas/v4
+  api_key: 0ade9a4a61f0475b8de463eef75ea190.nXxoCPs2TyrXm6kQ
+  api_mode: openai_chat
+  models:
+    glm-4-flash:
+      name: GLM-4-Flash
+  model: glm-4-flash
 mcp_servers: {}
 
 # ── Fallback Model ────────────────────────────────────────────────────
