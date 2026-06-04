@@ -41852,3 +41852,26 @@ Done: 8 indexed, 101 unchanged, 0 empty/error
 Indexed chunks: 945, Files: 102
 
 --- Git commit & push ---
+[main af4bcd7] auto: sync + reindex 2026-06-04 15:30
+ 3 files changed, 33 insertions(+), 1 deletion(-)
+fatal: could not read Username for 'https://github.com': Device not configured
+Push failed (will retry next cycle)
+=== Done ===
+=== 2026-06-04 16:00 AIVault Sync ===
+--- Syncing OpenClaw memories ---
+All up to date, nothing to sync
+--- Syncing Hermes ↔ AIVault ---
+All in sync
+--- Syncing Codex sessions ---
+  ✅ 20260602-019e8649.md (12417 chars, source 0.6MB)
+
+Codex sessions: 1 synced, 16 unchanged
+--- Re-indexing ---
+Indexing 102 files...
+  ✅ _memory/agents/openclaw-codex/sessions/20260602-019e8649.md: 9 chunks
+
+Done: 9 indexed, 101 unchanged, 0 empty/error
+
+Indexed chunks: 946, Files: 102
+
+--- Git commit & push ---
