@@ -57,6 +57,19 @@ Adjust `/Users/didi/Documents/AIVault` if the AIVault path is different on anoth
 
 ## Daily Compile
 
-The daily compile currently generates a compile task in `_compiled/` for new or changed memory files, then commits and pushes it. This is the daily organizing checkpoint.
+The daily compile uses the OpenAI API to generate safe compiled summaries for new or changed memory files. It writes results under `_compiled/` and never overwrites original memory.
 
-If you want fully automatic LLM-authored compiled summaries, add a model-backed compiler step to `_meta/knowledge-compile.py` or run an agent daily against the generated compile task.
+Set `OPENAI_API_KEY` in the shell environment or in each computer's `_meta/local.env`:
+
+```bash
+OPENAI_API_KEY=sk-...
+AIVAULT_OPENAI_MODEL=gpt-5.5
+```
+
+Outputs:
+
+- `_compiled/agents/<agent>/<date>.md`
+- `_compiled/daily/<date>.md`
+- `_compiled/index.md`
+
+If `OPENAI_API_KEY` is missing, the script writes `_compiled/compile-task-<date>.md` as a fallback and does not mark the files as compiled.

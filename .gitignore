@@ -9,6 +9,8 @@
 .DS_Store
 *.swp
 *~
+__pycache__/
+*.pyc
 
 # Embeddings / index cache (can be rebuilt)
 *.index
