@@ -9,8 +9,10 @@ PYTHON="/Library/Frameworks/Python.framework/Versions/3.14/bin/python3"
 LOCAL_ENV="$VAULT/_meta/local.env"
 
 if [ -f "$LOCAL_ENV" ]; then
+    set -a
     # shellcheck disable=SC1090
     . "$LOCAL_ENV"
+    set +a
 fi
 
 echo "=== $(date '+%Y-%m-%d %H:%M') AIVault Sync ==="

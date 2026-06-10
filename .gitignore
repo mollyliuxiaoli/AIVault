@@ -17,4 +17,5 @@ chroma_db/
 
 # Sync logs
 _meta/sync.log
+_meta/daily-compile.log
 _meta/local.env
