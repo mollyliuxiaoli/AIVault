@@ -6,14 +6,23 @@ codex-to-aivault.py — 将 Codex CLI 聊天记录同步到 AIVault
 功能：
 1. 扫描 ~/.codex/sessions/ 下所有 JSONL 文件
 2. 提取用户提问 + 助手回复，转为 Markdown
-3. 写入 AIVault/_memory/agents/openclaw-codex/sessions/
+3. 写入 AIVault/_memory/agents/<machine>_codex/sessions/
 """
 import json, os, hashlib, re
 from pathlib import Path
-from datetime import datetime
+import socket
 
 CODEX_SESSIONS = os.path.expanduser("~/.codex/sessions")
-VAULT_SESSIONS = os.path.expanduser("~/Documents/AIVault/_memory/agents/openclaw-codex/sessions")
+
+
+def default_agent_name():
+    host = socket.gethostname().split(".")[0].lower()
+    safe = re.sub(r"[^a-z0-9_-]+", "_", host).strip("_")
+    return f"{safe or 'local'}_codex"
+
+
+CODEX_AGENT_NAME = os.environ.get("AIVAULT_CODEX_AGENT_NAME", default_agent_name())
+VAULT_SESSIONS = os.path.expanduser(f"~/Documents/AIVault/_memory/agents/{CODEX_AGENT_NAME}/sessions")
 
 # Tags to strip from user messages
 STRIP_PATTERNS = [

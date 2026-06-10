@@ -17,3 +17,4 @@ chroma_db/
 
 # Sync logs
 _meta/sync.log
+_meta/local.env

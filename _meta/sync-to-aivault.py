@@ -15,7 +15,7 @@ AGENT_MAP = {
     "advisor": "openclaw-advisor",
     "be-rich": "openclaw-be-rich",
     "claude": "openclaw-claude",
-    "codex": "openclaw-codex",
+    "codex": os.environ.get("AIVAULT_OPENCLAW_CODEX_AGENT_NAME", "openclaw-codex"),
     "douyin-content-bot": "openclaw-douyin",
     "product-req": "openclaw-product-req",
     "work-assistant": "openclaw-work-assistant",

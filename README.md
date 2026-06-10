@@ -13,7 +13,7 @@ AIVault/
 │   │   ├── openclaw-advisor/   # 专家智囊团
 │   │   ├── openclaw-be-rich/   # 理财助手
 │   │   ├── openclaw-claude/    # OpenClaw Claude Agent
-│   │   ├── openclaw-codex/     # OpenClaw Codex Agent
+│   │   ├── <machine>_codex/    # Codex sessions for each computer
 │   │   ├── openclaw-douyin/    # 抖音内容Bot
 │   │   ├── openclaw-product-req/ # 产品需求Bot
 │   │   ├── openclaw-work-assistant/ # 打工助手
