@@ -49,10 +49,11 @@ Install these cron jobs on each computer:
 
 ```cron
 0,30 * * * * /bin/bash /Users/didi/Documents/AIVault/_meta/sync-and-index.sh >> /Users/didi/Documents/AIVault/_meta/sync.log 2>&1
-15 3 * * * /bin/bash /Users/didi/Documents/AIVault/_meta/daily-compile.sh >> /Users/didi/Documents/AIVault/_meta/daily-compile.log 2>&1
+30 11,14 * * * /bin/bash /Users/didi/Documents/AIVault/_meta/daily-compile.sh >> /Users/didi/Documents/AIVault/_meta/daily-compile.log 2>&1
+0 17,21 * * * /bin/bash /Users/didi/Documents/AIVault/_meta/daily-compile.sh >> /Users/didi/Documents/AIVault/_meta/daily-compile.log 2>&1
 ```
 
-Adjust `/Users/didi/Documents/AIVault` if the AIVault path is different on another computer.
+Adjust `/Users/didi/Documents/AIVault` if the AIVault path is different on another computer. The daily compile script keeps a local `_meta/daily-compile.last` stamp, so the retry times skip automatically after the first successful compile each day.
 
 ## Daily Compile
 

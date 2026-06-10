@@ -7,6 +7,8 @@ set -e
 VAULT="$HOME/Documents/AIVault"
 PYTHON="/Library/Frameworks/Python.framework/Versions/3.14/bin/python3"
 LOCAL_ENV="$VAULT/_meta/local.env"
+RUN_STAMP="$VAULT/_meta/daily-compile.last"
+TODAY="$(date '+%Y-%m-%d')"
 
 if [ -f "$LOCAL_ENV" ]; then
     set -a
@@ -18,6 +20,11 @@ fi
 echo "=== $(date '+%Y-%m-%d %H:%M') Daily Knowledge Compile ==="
 
 cd "$VAULT"
+
+if [ -f "$RUN_STAMP" ] && [ "$(cat "$RUN_STAMP")" = "$TODAY" ]; then
+    echo "Daily compile already completed for $TODAY; skipping"
+    exit 0
+fi
 
 # Step 0: Pull first so the daily compile sees memories from other computers.
 echo "--- Git pull ---"
@@ -59,4 +66,5 @@ if ! git push 2>&1; then
     fi
 fi
 
+echo "$TODAY" > "$RUN_STAMP"
 echo "=== Daily compile done ==="
